@@ -2,24 +2,27 @@ pipeline {
     agent any
 
     stages {
-        stage('collectiing the code') {
+        stage('collecting the code') {
             steps {
-               git 'https://github.com/sumeethkandi-pixel/mavenproject.git'
+                git 'https://github.com/sumeethkandi-pixel/mavenproject.git'
             }
         }
+
         stage('compile the code') {
             steps {
-               sh 'compile code'
+                sh 'mvn compile'
             }
         }
+
         stage('test the code') {
             steps {
-               sh 'test code'
+                sh 'mvn test'
             }
         }
+
         stage('build the code') {
             steps {
-               sh 'mvn package'
+                sh 'mvn package'
             }
         }
     }

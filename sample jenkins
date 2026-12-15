@@ -28,7 +28,7 @@ pipeline {
             mail bcc: '', body: 'This is to inform that the buils is success', cc: 'ruchithathati21@gmail.com', from: '', replyTo: '', subject: 'Build success', to: 'sumeethkandi@gmail.com'
 
         }
-        fail{
+        failure{
             mail bcc: '', body: 'This is to inform that the buils is failed', cc: 'ruchithathati21@gmail.com', from: '', replyTo: '', subject: 'Build failure', to: 'sumeethkandi@gmail.com'
         }
     }

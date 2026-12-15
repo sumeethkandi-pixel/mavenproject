@@ -1,0 +1,26 @@
+pipeline {
+    agent any
+
+    stages {
+        stage('COLLECTING CODE FROM GIT') {
+            steps {
+                git 'https://github.com/sumeethkandi-pixel/mavenproject.git'
+            }
+        }
+         stage('COMPILE THE CODE') {
+            steps {
+                sh'mvn compile'
+            }
+        }
+         stage('TEST THE CODE') {
+            steps {
+                sh'mvn test'
+            }
+        }
+         stage('BUILD THE CODE') {
+            steps {
+                sh'mvn package'
+            }
+        }
+    }
+}

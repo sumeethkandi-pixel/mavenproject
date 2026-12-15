@@ -14,7 +14,7 @@ pipeline {
         }
          stage('TEST THE CODE') {
             steps {
-                sh'mvn test'
+                sh'mvn Test'
             }
         }
          stage('BUILD THE CODE') {
